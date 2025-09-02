@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alberto & Patri</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="navigation">
+        <a href="#" class="nav-button" onclick="goToPage2()">más sonidos</a>
+    </div>
+
+    <h1>Alberto & Patri <br> 05/09/25</h1>
+
+    <div class="main-content">
+        <div class="sound-buttons-container">
+            <div class="button-wrapper" data-sound="keny">
+                <div class="button-background"></div>
+                <button class="sound-button" id="keny">KENY</button>
+            </div>
+
+            <div class="button-wrapper" data-sound="bichillo">
+                <div class="button-background"></div>
+                <button class="sound-button" id="bichillo">BICHILLO</button>
+            </div>
+        </div>
+
+        <div class="carousel-container">
+            <div class="carousel">
+                <div class="carousel-slides" id="carouselSlides">
+                    <div class="slide"><img src="img/1_fot.jpg" alt="Foto 1"></div>
+                    <div class="slide"><img src="img/2_fot.jpg" alt="Foto 2"></div>
+                    <div class="slide"><img src="img/3_fot.jpg" alt="Foto 3"></div>
+                    <div class="slide"><img src="img/4_fot.jpg" alt="Foto 4"></div>
+                    <div class="slide"><img src="img/5_fot.jpg" alt="Foto 5"></div>
+                </div>
+            </div>
+
+            <button class="carousel-arrow prev" onclick="previousSlide()">‹</button>
+            <button class="carousel-arrow next" onclick="nextSlide()">›</button>
+
+            <div class="carousel-nav">
+                <div class="carousel-dot active" onclick="goToSlide(0)"></div>
+                <div class="carousel-dot" onclick="goToSlide(1)"></div>
+                <div class="carousel-dot" onclick="goToSlide(2)"></div>
+                <div class="carousel-dot" onclick="goToSlide(3)"></div>
+                <div class="carousel-dot" onclick="goToSlide(4)"></div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
